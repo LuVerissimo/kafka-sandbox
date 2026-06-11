@@ -1,0 +1,23 @@
+# Kafka
+confluent-kafka==2.3.0
+confluent-kafka[avro]==2.3.0
+confluent-kafka[schemaregistry]==2.3.0
+
+# Schema / Serialization
+fastavro==1.9.4
+protobuf==4.25.3
+
+# Database
+psycopg2-binary==2.9.9
+
+# Utilities
+python-dotenv==1.0.1
+tenacity==8.2.3
+
+# Testing
+pytest==8.1.1
+pytest-asyncio==0.23.6
+pytest-mock==3.14.0
+
+# Observability
+prometheus-client==0.20.0
